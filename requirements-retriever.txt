@@ -1,0 +1,5 @@
+# 在现有 RAG 环境（Chroma、Sentence Transformers 等）基础上安装
+langchain-community==0.4.2
+langchain-classic==1.1.0
+rank-bm25==0.2.2
+jieba==0.42.1
